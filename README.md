@@ -19,6 +19,10 @@ An MCP server that provides real-time access to Chainlink's decentralized on-cha
 - **List Feeds by Chain**: Obtain a comma-separated list of price feed names for a specific chain (e.g., `FIL/ETH,FDUSD/USD` for `ethereum`).
 - **Configurable Feeds**: Define price feeds and RPC endpoints in a `feeds.json` file, supporting multiple chains and feed categories.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-chainlink-feeds-mcp).
+
 ## Supported Chains and Feeds
 
 The server supports **9 blockchain networks** with a total of **329 price feeds**, as defined in `feeds.json`:
